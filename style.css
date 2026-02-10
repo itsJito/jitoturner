@@ -12,19 +12,19 @@
 :root {
     /* Colors */
     --black: #0a0a0a;
-    --near-black: #121212;
-    --dark-gray: #1a1a1a;
-    --medium-gray: #2a2a2a;
-    --light-gray: #404040;
-    --text-gray: #a0a0a0;
-    --white: #f5f5f5;
-    --accent-red: #e63946;
-    --accent-gold: #d4af37;
-    --accent-bronze: #cd7f32;
+    --near-black: #111116;
+    --dark-gray: #181720;
+    --medium-gray: #2b2a36;
+    --light-gray: #4a4858;
+    --text-gray: #b9b6c9;
+    --white: #f5f2ea;
+    --accent-red: #c93d4f;
+    --accent-gold: #c9a15a;
+    --accent-bronze: #9d6f41;
     
     /* Typography */
     --font-display: 'Cinzel', serif;
-    --font-body: 'Cormorant Garamond', serif;
+    --font-body: 'Inter', sans-serif;
     
     /* Spacing */
     --section-padding: 120px;
@@ -42,10 +42,12 @@ html {
 
 body {
     font-family: var(--font-body);
-    background-color: var(--black);
+    background: radial-gradient(circle at 20% -20%, rgba(201, 161, 90, 0.12), transparent 40%),
+        radial-gradient(circle at 80% 0%, rgba(201, 61, 79, 0.10), transparent 35%),
+        var(--black);
     color: var(--white);
-    line-height: 1.7;
-    font-size: 18px;
+    line-height: 1.8;
+    font-size: 17px;
     overflow-x: hidden;
     position: relative;
 }
@@ -97,9 +99,9 @@ a {
     left: 0;
     width: 100%;
     padding: 30px 0;
-    background: rgba(10, 10, 10, 0.95);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    background: rgba(10, 10, 10, 0.86);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(201, 161, 90, 0.2);
     z-index: 1000;
     transition: var(--transition-smooth);
 }
@@ -212,7 +214,7 @@ a {
     justify-content: center;
     position: relative;
     padding: 120px 40px 80px;
-    background: linear-gradient(180deg, var(--black) 0%, var(--near-black) 50%, var(--dark-gray) 100%);
+    background: linear-gradient(180deg, #0a0a0d 0%, #13121b 52%, #191826 100%);
     overflow: hidden;
 }
 
@@ -401,8 +403,8 @@ a {
 }
 
 .philosophy-card {
-    background: linear-gradient(135deg, var(--near-black) 0%, var(--dark-gray) 100%);
-    border: 1px solid var(--medium-gray);
+    background: linear-gradient(145deg, rgba(26,24,35,0.95) 0%, rgba(15,14,21,0.98) 100%);
+    border: 1px solid rgba(201, 161, 90, 0.22);
     padding: 50px 40px;
     transition: var(--transition-smooth);
     position: relative;
@@ -424,7 +426,7 @@ a {
 .philosophy-card:hover {
     transform: translateY(-10px);
     border-color: var(--accent-gold);
-    box-shadow: 0 20px 60px rgba(212, 175, 55, 0.1);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.42), 0 0 0 1px rgba(201, 161, 90, 0.16);
 }
 
 .philosophy-card:hover::before {
@@ -453,9 +455,9 @@ a {
 
 /* Services Section */
 .services {
-    background: var(--near-black);
+    background: linear-gradient(180deg, rgba(17,17,22,0.98), rgba(12,12,17,0.98));
     border-top: 1px solid rgba(212, 175, 55, 0.1);
-    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    border-bottom: 1px solid rgba(201, 161, 90, 0.2);
 }
 
 .services-content {
@@ -466,14 +468,17 @@ a {
 
 .service-item {
     border-left: 3px solid var(--accent-gold);
-    padding-left: 40px;
+    padding: 18px 0 18px 40px;
+    border-radius: 0 12px 12px 0;
     transition: var(--transition-smooth);
 }
 
 .service-item:hover {
     border-left-color: var(--accent-red);
     transform: translateX(10px);
+    background: rgba(201, 161, 90, 0.06);
 }
+
 
 .service-header {
     display: flex;
@@ -778,7 +783,7 @@ cite {
 .pillar-card p {
     font-size: 16px;
     color: var(--text-gray);
-    line-height: 1.7;
+    line-height: 1.8;
     margin: 0;
 }
 
@@ -795,7 +800,7 @@ cite {
 .doctrine-article {
     margin-bottom: 80px;
     padding-bottom: 60px;
-    border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+    border-bottom: 1px solid rgba(201, 161, 90, 0.2);
 }
 
 .doctrine-article:last-child {
@@ -915,7 +920,7 @@ cite {
 
 .latin {
     font-family: var(--font-display);
-    font-size: 18px;
+    font-size: 17px;
     letter-spacing: 0.2em;
     color: var(--accent-gold);
 }
@@ -935,8 +940,8 @@ cite {
 }
 
 .type-card {
-    background: var(--dark-gray);
-    border: 1px solid var(--medium-gray);
+    background: linear-gradient(145deg, rgba(29,27,38,0.95) 0%, rgba(18,17,25,0.98) 100%);
+    border: 1px solid rgba(201, 161, 90, 0.2);
     padding: 50px 40px;
     text-align: center;
     transition: var(--transition-smooth);
@@ -962,7 +967,7 @@ cite {
 .type-card p {
     font-size: 16px;
     color: var(--text-gray);
-    line-height: 1.7;
+    line-height: 1.8;
     margin: 0;
 }
 
@@ -997,7 +1002,7 @@ cite {
 }
 
 .info-block h4 {
-    font-size: 18px;
+    font-size: 17px;
     color: var(--accent-gold);
     margin-bottom: 20px;
     letter-spacing: 0.1em;
@@ -1046,10 +1051,12 @@ cite {
 }
 
 .contact-form {
-    background: var(--near-black);
-    border: 1px solid var(--medium-gray);
+    background: linear-gradient(145deg, rgba(18,17,25,0.98) 0%, rgba(12,12,18,1) 100%);
+    border: 1px solid rgba(201, 161, 90, 0.24);
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.45);
     padding: 50px;
 }
+
 
 .form-group {
     margin-bottom: 30px;
@@ -1070,11 +1077,12 @@ cite {
 .form-group textarea {
     width: 100%;
     padding: 15px 20px;
-    background: var(--dark-gray);
-    border: 1px solid var(--medium-gray);
+    background: rgba(28, 27, 38, 0.9);
+    border: 1px solid rgba(201, 161, 90, 0.2);
     color: var(--white);
     font-family: var(--font-body);
-    font-size: 16px;
+    font-size: 15px;
+    letter-spacing: 0.01em;
     transition: var(--transition-smooth);
 }
 
@@ -1115,7 +1123,7 @@ cite {
 .btn-submit {
     width: 100%;
     padding: 20px;
-    background: linear-gradient(135deg, var(--accent-gold) 0%, var(--accent-red) 100%);
+    background: linear-gradient(135deg, #d0ac67 0%, #be5a62 100%);
     border: none;
     color: var(--black);
     font-family: var(--font-display);
@@ -1230,8 +1238,8 @@ cite {
 }
 
 .subsidiary-card {
-    background: var(--dark-gray);
-    border: 1px solid var(--medium-gray);
+    background: linear-gradient(140deg, rgba(30,28,39,0.95), rgba(19,18,27,0.98));
+    border: 1px solid rgba(201, 161, 90, 0.2);
     padding: 40px 30px;
     text-align: center;
     transition: var(--transition-smooth);
@@ -1494,5 +1502,19 @@ cite {
     
     .contact-form {
         padding: 30px 20px;
+    }
+}
+
+
+:focus-visible {
+    outline: 2px solid var(--accent-gold);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
     }
 }
