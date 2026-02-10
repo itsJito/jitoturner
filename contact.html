@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ascend - Vein</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="grain-overlay"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="VEred.png" alt="Vein Logo" class="logo-img">
+                <span class="logo-text">VEIN</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">HOME</a></li>
+                <li><a href="about.html" class="nav-link">DOCTRINE</a></li>
+                <li><a href="contact.html" class="nav-link active">ASCEND</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <span class="page-label">JOIN THE EMPIRE</span>
+            <h1 class="page-title">Ascend</h1>
+            <p class="page-subtitle">The gates open only for the worthy.<br>Prove yourself.</p>
+        </div>
+    </section>
+
+    <!-- Inquiry Types -->
+    <section class="inquiry-types">
+        <div class="container">
+            <div class="types-grid">
+                <div class="type-card">
+                    <div class="type-icon">⚔</div>
+                    <h3>Alliance Proposals</h3>
+                    <p>For visionaries seeking strategic partnership. If you command an empire worth our attention, declare your intentions.</p>
+                </div>
+                <div class="type-card">
+                    <div class="type-icon">👁</div>
+                    <h3>Cultural Engineering</h3>
+                    <p>Brands seeking transformation into movements. We accept only those willing to commit fully to the doctrine.</p>
+                </div>
+                <div class="type-card">
+                    <div class="type-icon">⚡</div>
+                    <h3>Recruitment</h3>
+                    <p>Exceptional talent seeking purpose beyond profit. Entry requires more than skill—it demands alignment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <h2>The Summons</h2>
+                    <p class="contact-description">Communication with Vein is deliberate, not casual. State your purpose clearly. Ambiguity is weakness.</p>
+                    
+                    <div class="info-blocks">
+                        <div class="info-block">
+                            <h4>Standards</h4>
+                            <ul>
+                                <li>Responses are granted at our discretion</li>
+                                <li>Vague inquiries are discarded</li>
+                                <li>Excellence attracts swiftness, mediocrity delays</li>
+                                <li>All communications are evaluated for alignment</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="info-block">
+                            <h4>What We Seek</h4>
+                            <ul>
+                                <li>Strategic vision, not tactical thinking</li>
+                                <li>Long-term commitment, not opportunism</li>
+                                <li>Authentic excellence, not manufactured competence</li>
+                                <li>Cultural alignment with the doctrine</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="warning-box">
+                        <p><strong>Notice:</strong> Vein operates under strict hierarchical governance. All external relationships are evaluated by the Executive Branch and ratified by the Administrative Senate. Casual inquiries waste your time and ours.</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="Your email address">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="entity">Entity/Organization</label>
+                            <input type="text" id="entity" name="entity" placeholder="If applicable">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="inquiry-type">Purpose of Contact</label>
+                            <select id="inquiry-type" name="inquiry-type" required>
+                                <option value="">Select inquiry type</option>
+                                <option value="alliance">Strategic Alliance</option>
+                                <option value="engineering">Cultural Engineering Services</option>
+                                <option value="recruitment">Recruitment / Join the Empire</option>
+                                <option value="investment">Investment Opportunities</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="8" required placeholder="State your purpose with clarity and precision. What value do you bring to the empire?"></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="doctrine" name="doctrine" required>
+                                <span>I have read and align with the Vein Doctrine</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <span>SUBMIT YOUR PETITION</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+
+                        <p class="form-notice">Your submission will be reviewed by our Administrative Senate. Expect a response only if you demonstrate worthiness.</p>
+                    </form>
+
+                    <div class="form-success" id="formSuccess">
+                        <div class="success-icon">✓</div>
+                        <h3>Petition Received</h3>
+                        <p>Your communication has been submitted to the Administrative Senate for evaluation. If you demonstrate alignment with our doctrine and bring value to the empire, you will receive a response.</p>
+                        <p class="success-note"><em>Mediocrity receives silence. Excellence receives opportunity.</em></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subsidiaries Section -->
+    <section class="subsidiaries">
+        <div class="container">
+            <div class="section-header centered">
+                <span class="section-label">DOMINION</span>
+                <h2 class="section-title">The Empire's Reach</h2>
+            </div>
+            <p class="subsidiaries-intro">Vein operates through sovereign subsidiaries, each a pillar of excellence in its domain.</p>
+            <div class="subsidiaries-grid">
+                <div class="subsidiary-card">
+                    <h3>UltraVizion Records</h3>
+                    <p>Music empire engineering. Artist sovereignty meets commercial dominance.</p>
+                </div>
+                <div class="subsidiary-card">
+                    <h3>StaticHouse Media</h3>
+                    <p>Content creation forged with intentionality. Media that moves culture, not follows it.</p>
+                </div>
+                <div class="subsidiary-card">
+                    <h3>Armaduro Defense Agency</h3>
+                    <p>Strategic protection for visionary enterprises. Security through structure.</p>
+                </div>
+                <div class="subsidiary-card">
+                    <h3>Artifex Apparel</h3>
+                    <p>Wearable doctrine. Fashion as cultural statement, not consumer product.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <div class="container">
+            <div class="final-cta-content">
+                <div class="cta-symbol">◈</div>
+                <h2>The Choice Is Yours</h2>
+                <p>Remain in the decay of mediocrity, or ascend to the empire of excellence.</p>
+                <p class="latin-large">Virtus et Excellentia</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <div class="footer-logo">
+                        <img src="VEred.png" alt="Vein Logo" class="logo-img">
+                        <span>VEIN</span>
+                    </div>
+                    <p class="footer-tagline">Architects of the New Renaissance</p>
+                </div>
+                <div class="footer-right">
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">Doctrine</a>
+                        <a href="contact.html">Ascend</a>
+                    </div>
+                    <div class="footer-legal">
+                        <p>&copy; 2026 Vein LLC. All rights reserved.</p>
+                        <p class="latin-text">Virtus et Excellentia</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
